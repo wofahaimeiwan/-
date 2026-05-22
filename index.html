@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MacBook Air M5 13 英寸产品信息</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark"></span>
+        <span>笔记本产品库</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#guide">关键指标</a>
+        <a href="#product-list">产品列表</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="guide-section" id="guide" aria-labelledby="guide-title">
+        <div class="section-heading">
+          <p class="eyebrow">Buying Guide</p>
+          <h2 id="guide-title">先理解几个关键指标</h2>
+          <p>如果你不熟悉电脑配置，可以先按下面几条来判断一台机器适不适合自己。</p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-item" data-sort-preset="cpu" tabindex="0" role="button" aria-label="按 CPU 多核排序">
+            <h3>CPU 多核</h3>
+            <p>决定编译代码、批量处理图片、视频导出、跑复杂表格和多任务时的速度。核心越强，越适合生产力工作。</p>
+          </article>
+          <article class="guide-item" data-sort-preset="gpu" tabindex="0" role="button" aria-label="按 GPU 算力排序">
+            <h3>GPU / AI 算力</h3>
+            <p>决定 3D、游戏、剪辑加速和本地 AI 推理能力。RTX 5070 Ti 强于 RTX 5070，RTX 5070 强于 RTX 5060。</p>
+          </article>
+          <article class="guide-item" data-sort-preset="gpu" tabindex="0" role="button" aria-label="按显存和 GPU 算力排序">
+            <h3>显存</h3>
+            <p>本地 AI、3D 场景和大素材创作很吃显存。12GB 比 8GB 更从容，尤其适合跑更大的模型或更复杂工程。</p>
+          </article>
+          <article class="guide-item" data-sort-preset="portable,battery" tabindex="0" role="button" aria-label="按便携和续航排序">
+            <h3>便携和续航</h3>
+            <p>重量越低、能效越好，越适合每天带出门。游戏本性能强但通常更重、续航更短；轻薄本体验更轻松。</p>
+          </article>
+          <article class="guide-item" data-sort-preset="quality" tabindex="0" role="button" aria-label="按质感排序">
+            <h3>质感定位</h3>
+            <p>轻薄本通常做工和触感更精致，全能本更均衡，游戏本优先散热和性能。这个维度更偏日常使用感受。</p>
+          </article>
+          <article class="guide-item" data-sort-preset="cpu,gpu" tabindex="0" role="button" aria-label="按综合生产力排序">
+            <h3>怎么选</h3>
+            <p>移动办公优先看便携和续航；AI、3D、剪辑优先看 GPU 和显存；开发、导出和多任务优先看 CPU 多核。</p>
+          </article>
+        </div>
+        <a class="slide-hint" href="#product-list" aria-label="进入产品列表">向右滑动查看产品列表 →</a>
+      </section>
+
+      <div class="info-modal" id="metric-modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="metric-modal-title">
+          <button class="modal-close" type="button" data-close-modal aria-label="关闭">×</button>
+          <p class="eyebrow" id="metric-modal-kicker">Metric Guide</p>
+          <h2 id="metric-modal-title">指标说明</h2>
+          <div class="modal-content" id="metric-modal-content"></div>
+        </section>
+      </div>
+
+      <section class="section" id="product-list" aria-labelledby="product-list-title">
+        <div class="section-heading">
+          <p class="eyebrow">Product List</p>
+          <h2 id="product-list-title">产品信息列表</h2>
+          <a class="back-link" href="#guide" aria-label="返回关键指标">← 返回关键指标</a>
+        </div>
+
+        <div class="sort-panel" aria-label="产品排序">
+          <div>
+            <p class="eyebrow">Sort Tags</p>
+            <h3>按标签加分排序</h3>
+          </div>
+          <div class="sort-options">
+            <label><input type="checkbox" value="cpu" /> CPU 多核</label>
+            <label><input type="checkbox" value="gpu" /> GPU 算力</label>
+            <label><input type="checkbox" value="portable" /> 便携性</label>
+            <label><input type="checkbox" value="quality" /> 质感</label>
+            <label><input type="checkbox" value="battery" /> 续航</label>
+          </div>
+          <p class="sort-note">可多选，分数相加后从强到弱排序；未选择时保持原始列表顺序。</p>
+          <p class="active-sort" id="active-sort">当前排序：默认顺序</p>
+        </div>
+
+        <div class="product-list" id="sortable-products">
+        <div class="product-card" data-sort-index="0" data-score-cpu="1" data-score-gpu="1" data-score-portable="9" data-score-quality="3" data-score-battery="10">
+          <img src="images/macbook-air-m5-cover.jpg" alt="MacBook Air M5 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Apple</p>
+                <h3>MacBook Air 13</h3>
+              </div>
+              <strong class="product-price">7819.15 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>MDHJ4CH/A</dd></div>
+              <div><dt>配置</dt><dd>16GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Apple M5 10 核 CPU</dd></div>
+              <div><dt>GPU</dt><dd>Apple M5 10 核 GPU</dd></div>
+              <div><dt>尺寸</dt><dd>13 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.23 kg</dd></div>
+            </dl>
+            <p class="product-review">轻薄和续航是核心优势，适合文档、编程、剪辑轻负载和移动办公；M5 的 CPU 日常生产力很稳，但 GPU/AI 本地算力更偏轻量。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://item.jd.com/100328375916.html" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://www.apple.com.cn/macbook-air/specs/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="1" data-score-cpu="5" data-score-gpu="3" data-score-portable="7" data-score-quality="2" data-score-battery="8">
+          <img src="images/macbook-pro-m5-cover.jpg" alt="MacBook Pro M5 Pro 15+16 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Apple</p>
+                <h3>MacBook Pro 14</h3>
+              </div>
+              <strong class="product-price">16409.01 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>MGDN4CH/A 或 MGDR4CH/A</dd></div>
+              <div><dt>配置</dt><dd>24GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Apple M5 Pro 15 核 CPU</dd></div>
+              <div><dt>GPU</dt><dd>Apple M5 Pro 16 核 GPU</dd></div>
+              <div><dt>尺寸</dt><dd>14 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.60 kg</dd></div>
+            </dl>
+            <p class="product-review">CPU 多核明显强于 Air，适合开发、内容创作和长时间生产力任务；GPU/AI 能力中等偏上，机身质感好，便携和续航也比较均衡。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=MacBook%20Pro%2014%20M5%20Pro%2024GB%201TB" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://www.apple.com/macbook-pro/specs/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="2" data-score-cpu="9" data-score-gpu="9" data-score-portable="1" data-score-quality="1" data-score-battery="2">
+          <img src="images/mechrevo-yaoshi16-ultra.jpg" alt="机械革命耀世16 Ultra 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">MECHREVO</p>
+                <h3>机械革命 耀世 16 Ultra</h3>
+              </div>
+              <strong class="product-price">14499 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>耀世16 Ultra</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 9 290HX Plus</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB</dd></div>
+              <div><dt>尺寸</dt><dd>16 英寸</dd></div>
+              <div><dt>重量</dt><dd>2.7 kg</dd></div>
+            </dl>
+            <p class="product-review">CPU 和 RTX 5070 Ti 让它在渲染、建模和本地 AI 推理上很强，性能优先级高；短板是重量、续航和游戏本外观质感。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=%E6%9C%BA%E6%A2%B0%E9%9D%A9%E5%91%BD%20%E8%80%80%E4%B8%9616%20Ultra%20RTX5070Ti" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://www.mechrevo.com/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="3" data-score-cpu="9" data-score-gpu="7" data-score-portable="0" data-score-quality="1" data-score-battery="3">
+          <img src="images/lenovo-y9000p-2026.jpg" alt="联想拯救者Y9000P 2026 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Lenovo Legion</p>
+                <h3>联想拯救者 Y9000P 2026</h3>
+              </div>
+              <strong class="product-price">13999 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>Y9000P 2026</dd></div>
+              <div><dt>配置</dt><dd>16GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 9 290HX Plus</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5070 Laptop GPU 12GB</dd></div>
+              <div><dt>尺寸</dt><dd>16 英寸</dd></div>
+              <div><dt>重量</dt><dd>2.5 kg</dd></div>
+            </dl>
+            <p class="product-review">CPU 多核和 RTX 5070 适合重度生产力、训练/推理入门和游戏；16GB 内存略保守，便携性和续航更偏性能本取向。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://item.jd.com/100349454420.html" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://item.lenovo.com.cn/product/1054234.html" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="4" data-score-cpu="8" data-score-gpu="9" data-score-portable="5" data-score-quality="1" data-score-battery="4">
+          <img src="images/lenovo-y9000p-ultimate-2025.jpg" alt="联想拯救者Y9000P 2025 至尊版白色产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Lenovo Legion</p>
+                <h3>联想拯救者 Y9000P 至尊版 2025</h3>
+              </div>
+              <strong class="product-price">市场约 20000 / 二手约 17000</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>Y9000P 至尊版白色</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 9 275HX</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB</dd></div>
+              <div><dt>尺寸</dt><dd>16 英寸</dd></div>
+              <div><dt>重量</dt><dd>2.72 kg</dd></div>
+            </dl>
+            <p class="product-review">RTX 5070 Ti 和 32GB 内存对 AI、3D 和视频任务更友好，性能释放强；白色至尊版观感更精致，但重量和续航仍是游戏本水平。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=%E6%8B%AF%E6%95%91%E8%80%85%20Y9000P%20%E8%87%B3%E5%B0%8A%E7%89%88%20Ultra9%20275HX%205070Ti%20%E7%99%BD%E8%89%B2" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://m.lenovo.com.cn/wiki/product-doc-45777.html" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="5" data-score-cpu="4" data-score-gpu="5" data-score-portable="8" data-score-quality="3" data-score-battery="7">
+          <img src="images/rog-zephyrus-g16-2025.jpg" alt="ROG 幻14 Air 2025 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">ROG</p>
+                <h3>ROG 幻14 Air 2025</h3>
+              </div>
+              <strong class="product-price">二手约 11000</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>幻14 Air 2025</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>AMD Ryzen AI 9 HX 370</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5060 Laptop GPU 8GB</dd></div>
+              <div><dt>尺寸</dt><dd>14 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.57 kg</dd></div>
+            </dl>
+            <p class="product-review">便携、质感和续航很突出，适合移动创作和高质量日常办公；RTX 5060 能覆盖轻中度 AI 推理，CPU 生产力更偏高能效均衡。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=ROG%20%E5%B9%BB14%20Air%202025%20RTX5060" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://rog.asus.com.cn/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="6" data-score-cpu="4" data-score-gpu="9" data-score-portable="8" data-score-quality="3" data-score-battery="7">
+          <img src="images/rog-zephyrus-g16-2025.jpg" alt="ROG 幻14 Air 2025 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">ROG</p>
+                <h3>ROG 幻14 Air 2025</h3>
+              </div>
+              <strong class="product-price">二手约 15000</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>幻14 Air 2025</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>AMD Ryzen AI 9 HX 370</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB</dd></div>
+              <div><dt>尺寸</dt><dd>14 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.57 kg</dd></div>
+            </dl>
+            <p class="product-review">同样保持幻14 Air 的轻薄和质感优势，RTX 5070 Ti 12GB 显著提升本地 AI、3D 和创作算力；二手价格更高，但性能/便携组合更稀缺。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=ROG%20%E5%B9%BB14%20Air%202025%20RTX5070Ti" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://rog.asus.com.cn/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="7" data-score-cpu="6" data-score-gpu="7" data-score-portable="6" data-score-quality="2" data-score-battery="5">
+          <img src="images/lenovo-y7000x-2026.jpg" alt="联想拯救者Y7000X 2026 白色产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Lenovo Legion</p>
+                <h3>联想拯救者 Y7000X 2026</h3>
+              </div>
+              <strong class="product-price">11499 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>Y7000X 2026 白</dd></div>
+              <div><dt>配置</dt><dd>16GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 7 251HX</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5070 Laptop GPU 12GB</dd></div>
+              <div><dt>尺寸</dt><dd>15.3 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.95 kg</dd></div>
+            </dl>
+            <p class="product-review">15.3 英寸机身兼顾性能和移动性，RTX 5070 12GB 对本地 AI 推理和创作加速更友好；16GB 内存仍偏保守，质感和续航属于均衡档。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=%E6%8B%AF%E6%95%91%E8%80%85%20Y7000X%202026%20RTX5060%20%E7%99%BD" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://item.lenovo.com.cn/product/1054211.html" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="8" data-score-cpu="8" data-score-gpu="5" data-score-portable="5" data-score-quality="2" data-score-battery="6">
+          <img src="images/lenovo-y9000x-2025.jpg" alt="联想拯救者Y9000X 2025 产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Lenovo Legion</p>
+                <h3>联想拯救者 Y9000X 2025</h3>
+              </div>
+              <strong class="product-price">二手约 13000</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>Y9000X 2025</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 9 275HX</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5060 Laptop GPU 8GB</dd></div>
+              <div><dt>尺寸</dt><dd>16 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.98 kg</dd></div>
+            </dl>
+            <p class="product-review">Ultra 9 + RTX 5060 适合开发、剪辑和中度 AI 推理，32GB 内存比较舒服；机身比传统游戏本轻，质感和续航更偏全能本。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=%E6%8B%AF%E6%95%91%E8%80%85%20Y9000X%202025%20RTX5060" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://item.lenovo.com.cn/product/1045457.html" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-sort-index="9" data-score-cpu="3" data-score-gpu="5" data-score-portable="6" data-score-quality="2" data-score-battery="7">
+          <img src="images/thinkbook16plus-2026.jpg" alt="ThinkBook 16+ 2026 白色产品图" />
+          <div class="product-info">
+            <div class="product-title-row">
+              <div>
+                <p class="eyebrow">Lenovo ThinkBook</p>
+                <h3>ThinkBook 16+ 2026</h3>
+              </div>
+              <strong class="product-price">11499 元</strong>
+            </div>
+            <dl class="info-list">
+              <div><dt>型号</dt><dd>ThinkBook 16+ 2026 白</dd></div>
+              <div><dt>配置</dt><dd>32GB / 1TB</dd></div>
+              <div><dt>CPU</dt><dd>Intel Core Ultra 7 356H</dd></div>
+              <div><dt>GPU</dt><dd>NVIDIA GeForce RTX 5060 Laptop GPU 8GB</dd></div>
+              <div><dt>尺寸</dt><dd>16 英寸</dd></div>
+              <div><dt>重量</dt><dd>1.95 kg</dd></div>
+            </dl>
+            <p class="product-review">生产力、便携和商务质感比较均衡，RTX 5060 提供 AI 和创作加速；性能释放通常不如游戏本激进，但续航和日常体验更稳。</p>
+            <div class="card-actions">
+              <a class="link-button" href="https://search.jd.com/Search?keyword=ThinkBook%2016%2B%202026%20U7%20356H%20RTX5060%20%E7%99%BD" target="_blank" rel="noreferrer">京东商品页</a>
+              <a class="link-button ghost" href="https://item.lenovo.com.cn/" target="_blank" rel="noreferrer">官方介绍</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
